@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+out_dir/
+out_figs/
+out_report/
+product.json

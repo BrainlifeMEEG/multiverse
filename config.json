@@ -1,0 +1,8 @@
+{
+    "raw": "/path/to/sub-01_task-example_raw.fif",
+    "subject_results": [],
+    "yaml": "multiverse:\n  name: example\n  seed: 1\n  default: {highpass: \"0.1\", baseline: pre200}\n  universe:\n    - op: set_channel_types\n      mapping: {VEOG: eog, HEOG: eog}\n    - fork: highpass\n      options:\n        \"0.1\": {op: filter, l_freq: 0.1, h_freq: 30}\n        \"1\": {op: filter, l_freq: 1.0, h_freq: 30}\n    - op: reference\n      ref_channels: average\n    - op: epoch\n      tmin: -0.2\n      tmax: 0.8\n      event_regex: '(\\d+)$'\n    - fork: baseline\n      options:\n        pre200: {op: baseline, window: [-0.2, 0]}\n        pre100: {op: baseline, window: [-0.1, 0]}\n  analyses:\n    P1:\n      conditions: {a: '^1', b: '^2'}\n      contrast: [a, b]\n      channels: {occipital: [O1, Oz, O2]}\n      windows: {p1: [0.08, 0.13]}\n      scores:\n        mean: {kind: mean}\n        peak: {kind: peak, polarity: pos}\n",
+    "dry_run": false,
+    "analyses": "",
+    "n_jobs": 1
+}
