@@ -90,6 +90,8 @@ default_jobs = len(os.sched_getaffinity(0)) if hasattr(os, 'sched_getaffinity') 
 n_jobs = config.get('n_jobs')
 if n_jobs is None:
     n_jobs = default_jobs
+if isinstance(n_jobs, float) and n_jobs.is_integer():  # brainlife number parameters can arrive as floats
+    n_jobs = int(n_jobs)
 if isinstance(n_jobs, bool) or not isinstance(n_jobs, int) or n_jobs < 1:
     exit_with_error(product_items, f"Config 'n_jobs' must be a positive integer, got {n_jobs!r}.")
 
