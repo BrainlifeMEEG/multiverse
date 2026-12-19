@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://github.com/brainlife/abcd-spec"><img src="https://img.shields.io/badge/ABCD_Spec-v1.1-green.svg" alt="ABCD Spec v1.1"></a>
-  <a href="https://brainlife.io/app/APPID"><img src="https://img.shields.io/badge/Brainlife-app-blue.svg" alt="Run on brainlife.io"></a>
+  <a href="https://brainlife.io/app/6b26e9dc5568a9bc7f58e495"><img src="https://img.shields.io/badge/Brainlife-app-blue.svg" alt="Run on brainlife.io"></a>
   <a href="license.txt"><img src="https://img.shields.io/badge/License-AGPL--3.0-lightgrey.svg" alt="License"></a>
 </p>
 
@@ -25,7 +25,7 @@ A multiverse analysis runs every defensible way of processing and analysing the 
 | **Container** | `brainlifemeeg/mne:1.12.1` |
 | **Resources** | 8 CPUs · 32 GB memory · 12 h walltime |
 | **Requires** | run-time `pip install` of `rich` and `pyyaml` (network access to PyPI) |
-| **Run it** | [brainlife.io/app/APPID](https://brainlife.io/app/APPID) |
+| **Run it** | [brainlife.io/app/6b26e9dc5568a9bc7f58e495](https://brainlife.io/app/6b26e9dc5568a9bc7f58e495) |
 
 #### Inputs
 
@@ -62,7 +62,7 @@ Give exactly one of the two, unless `dry_run` is true.
 
 ### On brainlife.io
 
-1. Open the App at [brainlife.io/app/APPID](https://brainlife.io/app/APPID).
+1. Open the App at [brainlife.io/app/6b26e9dc5568a9bc7f58e495](https://brainlife.io/app/6b26e9dc5568a9bc7f58e495).
 2. Check the specification with a dry run: paste it in `yaml`, set `dry_run` to true, press **Execute**.
 3. Subject mode: give one `raw` dataset per run (a pipeline rule runs it for every subject), with the same `yaml`. Each run saves an `out_dir` dataset (tag it, e.g. `mv-subject`) and a report.
 4. Group mode: give all the subject `out_dir` datasets as `subject_results`, with the same `yaml`, and press **Execute**. The tables and the report are saved to the project; the figures are shown on the task page.
@@ -206,7 +206,7 @@ Takes `neuro/meeg/mne/raw` from a conversion App (e.g. a `*2mne` App); the steps
 
 If you use this App, please cite it, the software it builds on and brainlife.io:
 
-- Multiverse Analysis of MEG/EEG Data. brainlife.io App. [brainlife.io/app/APPID](https://brainlife.io/app/APPID)
+- Multiverse Analysis of MEG/EEG Data. brainlife.io App. [brainlife.io/app/6b26e9dc5568a9bc7f58e495](https://brainlife.io/app/6b26e9dc5568a9bc7f58e495)
 - Gramfort A, et al. MEG and EEG data analysis with MNE-Python. Front Neurosci 7(267):1-13 (2013). [doi:10.3389/fnins.2013.00267](https://doi.org/10.3389/fnins.2013.00267)
 - Steegen S, Tuerlinckx F, Gelman A, Vanpaemel W. Increasing transparency through a multiverse analysis. *Perspectives on Psychological Science* 11(5):702-712 (2016). [doi:10.1177/1745691616658637](https://doi.org/10.1177/1745691616658637)
 - Simonsohn U, Simmons JP, Nelson LD. Specification curve analysis. *Nature Human Behaviour* 4:1208-1214 (2020). [doi:10.1038/s41562-020-0912-z](https://doi.org/10.1038/s41562-020-0912-z)
